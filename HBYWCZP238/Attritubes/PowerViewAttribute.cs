@@ -1,0 +1,12 @@
+namespace HBYWCZP238.Attritubes
+{
+    public class PowerViewAttribute : Attribute
+    {
+        public PowerEnum Power { get; }
+
+        public PowerViewAttribute(PowerEnum power)
+        {
+            Power = power;
+        }
+    }
+}
